@@ -1,0 +1,5 @@
+{
+  "name": "Medical Record Summarizer",
+  "description": "A professional AI-powered tool that translates English medical records into Korean, summarizes them, and identifies key diagnostic information using Gemini API.",
+  "requestFramePermissions": []
+}
